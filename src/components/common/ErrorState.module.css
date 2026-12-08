@@ -1,0 +1,88 @@
+.wrapper {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 3.25rem 1.5rem;
+  text-align: center;
+  max-width: 560px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  animation: fadeInUp 0.3s ease;
+}
+
+.iconBox {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.notFound {
+  background: rgba(0, 181, 204, 0.14);
+  color: var(--portal-cyan);
+  border: 1px solid var(--border-cyan);
+}
+
+.danger {
+  background: rgba(242, 84, 91, 0.14);
+  color: var(--status-dead);
+  border: 1px solid rgba(242, 84, 91, 0.4);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--text-primary);
+}
+
+.message {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  max-width: 420px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.primaryBtn {
+  background: var(--portal-green);
+  color: #071105;
+}
+
+.primaryBtn:hover {
+  background: var(--portal-green-bright);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-portal);
+}
+
+.secondaryBtn {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.secondaryBtn:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-cyan);
+}

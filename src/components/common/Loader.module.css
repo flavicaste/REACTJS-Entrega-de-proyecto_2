@@ -1,0 +1,85 @@
+.loaderWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.portalRing {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    var(--portal-green),
+    var(--portal-cyan),
+    var(--portal-yellow),
+    var(--portal-green)
+  );
+  padding: 5px;
+  animation: spinPortal 1.15s linear infinite;
+  box-shadow: 0 0 28px rgba(151, 206, 76, 0.45);
+}
+
+.portalCore {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #eaff9e 0%, #97ce4c 38%, #0f1524 72%);
+}
+
+.loaderText {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.skeletonCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+.skeletonMedia {
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(135deg, #161f33 0%, #1d2942 100%);
+}
+
+.skeletonBody {
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.skeletonTitle {
+  height: 20px;
+  width: 72%;
+  border-radius: 6px;
+  background: #202d48;
+}
+
+.skeletonLine {
+  height: 14px;
+  width: 90%;
+  border-radius: 6px;
+  background: #1a243b;
+}
+
+.skeletonLineShort {
+  height: 14px;
+  width: 55%;
+  border-radius: 6px;
+  background: #1a243b;
+}
